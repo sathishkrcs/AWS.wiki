@@ -97,4 +97,4 @@ Here’s a comprehensive list of important keywords and concepts relevant to AWS
 76. **Problem-Solving**
 77. **Project Management**
 
-This list covers a wide range of topics that a solution architect should be familiar with in AWS. Understanding these keywords and their associated concepts will help you design and implement effective cloud solutions. If you need more information about any specific term or concept, feel free to ask!
+![image](https://github.com/user-attachments/assets/9de978f9-a771-4201-8c38-19e834b122a6)
